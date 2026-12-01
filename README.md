@@ -22,8 +22,3 @@ Data Cleaning: What operations did you perform?
 
 
 
-Data Analysis: What questions did you analyze?
-- Movies vs. TV shows?
-- Most popular genres?
-- Country-wise content?
-- Year-wise content trends?
